@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лекция 08 - Профессия фронтенд-разработчика</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ШАПКА -->
+    <header>
+        <div class="logo">
+            <div class="logo-icon">08</div>
+            <div class="logo-text">
+                <strong>FRONTEND COURSE</strong>
+                <span>Профессия и карьера</span>
+            </div>
+        </div>
+             <nav>
+        <a href="#map">Карта</a>
+        <a href="#lectures">HTML</a>
+        <a href="#lectures">Семантика</a>
+        <a href="#lectures">JavaScript</a>
+        <a href="#lectures">Публикация</a>
+         <a href="#test">Тест</a>
+        <a href="#plan90" class="btn-nav">План 90 дней</a>
+    </nav>
+</header>
+
+    <main>
+        <!-- ГЕРОЙ-СЕКЦИЯ -->
+        <section id="start" class="hero">
+            <div class="hero-content">
+                <div class="hero-badge">— ЛЕКЦИЯ 08 — ФИНАЛЬНЫЙ МОДУЛЬ</div>
+                <h1>Кем стать во <span class="gradient-text">фронтенде</span> и как туда добраться</h1>
+                <p>Вы уже умеете верстать, оживлять интерфейс, публиковать сайты и работать с API. Теперь разберёмся, как эти навыки складываются в профессию: какие бывают роли, зачем нужны фреймворки, что знать о бэкенде и как выстроить рост от Junior к Senior.</p>
+                
+                <div class="hero-buttons">
+                    <button id="start-btn" class="btn-primary">Начать лекцию <span>→</span></button>
+                    <a href="#test" class="btn-secondary">Проверить знания</a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat">
+                        <strong>6</strong>
+                        <span>направлений роста</span>
+                    </div>
+                    <div class="stat">
+                        <strong>4</strong>
+                        <span>уровня карьеры</span>
+                    </div>
+                    <div class="stat">
+                        <strong>90</strong>
+                        <span>дней до портфолио</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-code">
+                <div class="code-window">
+                    <div class="window-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="window-title">career-path.js</span>
+                    </div>
+                    <pre><code><span class="comment">// что дальше после основ?</span>
+<span class="keyword">const</span> developer = {
+  foundation: [<span class="string">'HTML'</span>, <span class="string">'CSS'</span>, <span class="string">'JS'</span>],
+  next: <span class="string">'framework + real projects'</span>,
+  goal: <span class="string">'уверенный Junior'</span>,
+  mindset: <span class="string">'учиться каждый день'</span>
+};<span class="cursor"></span></code></pre>
+                </div>
+                <div class="code-caption">
+                    <span>Главная мысль:</span> фреймворки приходят и уходят, а сильная база HTML, CSS и JavaScript остаётся с вами навсегда.
+                </div>
+            </div>
+        </section>
+
+        <!-- ЛЕКЦИИ -->
+        <section id="lectures" class="content-section">
+            <h2 class="section-title">Лекции курса</h2>
+
+            <!-- Лекция 1 -->
+            <article class="lecture-card" data-lecture="1">
+                <h3>Лекция 1. Основы HTML</h3>
+                <p class="preview">Структура документа, теги, вложенность, блочные и строчные элементы.</p>
+                <div class="lecture-body hidden">
+                    <p><strong>Язык разметки HTML</strong> — это скелет любой веб-страницы. Браузер читает HTML-код сверху вниз и строит из него DOM-дерево (Document Object Model).</p>
+                    <p>Каждый документ должен начинаться с <code>&lt;!DOCTYPE html&gt;</code> (сообщает браузеру, что это HTML5). Корневой тег — <code>&lt;html lang="ru"&gt;</code>, внутри него лежат два главных блока:</p>
+                    <ul>
+                        <li><code>&lt;head&gt;</code> — скрытая от пользователя служебная информация. Здесь указывается кодировка <code>&lt;meta charset="UTF-8"&gt;</code> (без неё кириллица превратится в «кракозябры»), масштабирование для мобильных <code>&lt;meta name="viewport"&gt;</code>, заголовок вкладки <code>&lt;title&gt;</code> и подключение стилей <code>&lt;link&gt;</code>.</li>
+                        <li><code>&lt;body&gt;</code> — всё видимое содержимое страницы (текст, картинки, кнопки).</li>
+                    </ul>
+                    
+                    <p><strong>Правила синтаксиса:</strong></p>
+                    <ul>
+                        <li>Одиночные (пустые) теги не имеют закрывающей пары: <code>&lt;br&gt;</code> (перенос), <code>&lt;hr&gt;</code> (линия), <code>&lt;img&gt;</code> (картинка), <code>&lt;input&gt;</code> (поле ввода), <code>&lt;meta&gt;</code>, <code>&lt;link&gt;</code>.</li>
+                        <li><strong>Вложенность:</strong> теги должны закрываться в обратном порядке. Неправильно: <code>&lt;p&gt;&lt;strong&gt;текст &lt;em&gt;курсив&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;</code>. Правильно: <code>&lt;p&gt;&lt;strong&gt;текст&lt;/strong&gt; &lt;em&gt;курсив&lt;/em&gt;&lt;/p&gt;</code>.</li>
+                    </ul>
+
+                    <p><strong>Блочные и строчные элементы:</strong></p>
+                    <ul>
+                        <li><strong>Блочные</strong> занимают всю доступную ширину и начинаются с новой строки. Примеры: <code>&lt;div&gt;</code>, <code>&lt;p&gt;</code>, <code>&lt;h1&gt;</code>, <code>&lt;section&gt;</code>.</li>
+                        <li><strong>Строчные</strong> занимают только ширину своего содержимого и идут в потоке текста. Примеры: <code>&lt;span&gt;</code>, <code>&lt;a&gt;</code>, <code>&lt;strong&gt;</code>, <code>&lt;em&gt;</code>.</li>
+                    </ul>
+
+                    <p><strong>Текст и изображения:</strong> Для выделения используются <code>&lt;strong&gt;</code> (важность), <code>&lt;em&gt;</code> (акцент), <code>&lt;mark&gt;</code> (маркер), <code>&lt;del&gt;</code> и <code>&lt;ins&gt;</code> (удаленный/вставленный текст), <code>&lt;blockquote&gt;</code> (цитата). У тега <code>&lt;img&gt;</code> обязательно должен быть атрибут <code>alt</code> (текст, если картинка не загрузится) и <code>src</code> (путь к файлу).</p>
+                </div>
+                <button class="btn-toggle">Начать лекцию</button>
+            </article>
+
+            <!-- Лекция 2 -->
+            <article class="lecture-card" data-lecture="2">
+                <h3>Лекция 2. Семантика и структура</h3>
+                <p class="preview">header, nav, main, section, article, form — собираем страницу.</p>
+                <div class="lecture-body hidden">
+                    <p><strong>Семантическая верстка</strong> — это использование тегов по их смыслу. Это помогает поисковикам (SEO) и программам для незрячих людей (скринридерам) понимать, где на сайте шапка, а где основная статья.</p>
+                    
+                    <p><strong>Основные структурные теги:</strong></p>
+                    <ul>
+                        <li><code>&lt;header&gt;</code> — шапка сайта или отдельного блока (логотип, навигация).</li>
+                        <li><code>&lt;nav&gt;</code> — блок с навигационными ссылками (меню).</li>
+                        <li><code>&lt;main&gt;</code> — основное содержимое страницы (должен быть только один на странице).</li>
+                        <li><code>&lt;section&gt;</code> — смысловой раздел сайта (например, блок «Навыки»).</li>
+                        <li><code>&lt;article&gt;</code> — независимая единица контента (карточка товара, пост в блоге).</li>
+                        <li><code>&lt;aside&gt;</code> — боковая панель с дополнительной информацией.</li>
+                        <li><code>&lt;footer&gt;</code> — подвал сайта (копирайты, контакты).</li>
+                    </ul>
+
+                    <p><strong>Формы:</strong> Служат для отправки данных на сервер. Элемент <code>&lt;form&gt;</code> оборачивает поля ввода.</p>
+                    <ul>
+                        <li>Тег <code>&lt;label for="name"&gt;</code> связывается с полем <code>&lt;input id="name"&gt;</code>. При клике на текст подписи, активируется поле ввода.</li>
+                        <li>Поля: <code>&lt;input type="text"&gt;</code> (текст), <code>type="email"</code> (проверяет наличие @), <code>type="password"</code> (скрывает символы), <code>&lt;textarea&gt;</code> (многострочный текст), <code>&lt;button type="submit"&gt;</code> (кнопка отправки).</li>
+                        <li>Атрибут <code>required</code> запрещает отправку формы, если поле пустое.</li>
+                    </ul>
+
+                    <p><strong>Подключение скриптов:</strong> JS-файл лучше подключать в самом низу <code>&lt;/body&gt;</code> или в <code>&lt;head&gt;</code> с атрибутом <code>defer</code>. Пример: <code>&lt;script src="js/script.js" defer&gt;&lt;/script&gt;</code>. Это гарантирует, что скрипт выполнится только после того, как браузер загрузит весь HTML.</p>
+                </div>
+                <button class="btn-toggle">Начать лекцию</button>
+            </article>
+
+            <!-- Лекция 3 -->
+            <article class="lecture-card" data-lecture="3">
+                <h3>Лекция 3. Основы JavaScript</h3>
+                <p class="preview">Переменные, типы данных, шаблонные строки, условия.</p>
+                <div class="lecture-body hidden">
+                    <p>JavaScript — язык программирования, который «оживляет» сайт. Он выполняется прямо в браузере и позволяет реагировать на клики, менять HTML/CSS без перезагрузки страницы, проверять данные форм и загружать информацию с сервера.</p>
+                    
+                    <p><strong>Переменные</strong> — это контейнеры для хранения данных.</p>
+                    <ul>
+                        <li><code>let</code> — переменная, значение которой можно изменить. <code>let age = 20; age = 21;</code></li>
+                        <li><code>const</code> — константа, значение изменить нельзя (выдаст ошибку). <code>const name = "Иван";</code></li>
+                        <li><em>Правило:</em> всегда начинайте с <code>const</code>, и переходите на <code>let</code>, только если значение точно будет меняться.</li>
+                    </ul>
+
+                    <p><strong>Типы данных:</strong></p>
+                    <ul>
+                        <li>Строки: <code>"Привет"</code> (в кавычках).</li>
+                        <li>Числа: <code>42</code>, <code>3.14</code>.</li>
+                        <li>Логические: <code>true</code> / <code>false</code>.</li>
+                        <li>Массивы (списки): <code>const skills = ["HTML", "CSS", "JS"];</code>. Доступ по индексу с нуля: <code>skills[0]</code> вернёт "HTML". Длина: <code>skills.length</code>.</li>
+                        <li>Объекты (свойства): <code>const user = { name: "Артур", age: 52 };</code>. Доступ через точку: <code>user.name</code>.</li>
+                    </ul>
+
+                    <p><strong>Шаблонные строки:</strong> Вместо старого способа склеивания строк через плюс (<code>"Привет, " + name + "!"</code>) используется обратный апостроф и фигурные скобки: <code>`Привет, ${name}! Тебе ${age} лет.`</code>.</p>
+
+                    <p><strong>Условия:</strong> Позволяют выполнять код только при определенных обстоятельствах.</p>
+                    <pre><code><span class="keyword">const</span> hour = 14;
+<span class="keyword">if</span> (hour &lt; 12) {
+    console.log(<span class="string">"Доброе утро"</span>);
+} <span class="keyword">else if</span> (hour &lt; 18) {
+    console.log(<span class="string">"Добрый день"</span>);
+} <span class="keyword">else</span> {
+    console.log(<span class="string">"Добрый вечер"</span>);
+}</code></pre>
+                    <p>Главный инструмент разработчика — <code>console.log()</code>. Он выводит данные в консоль браузера (вкладка F12 -> Console), чтобы проверять работу кода.</p>
+                </div>
+                <button class="btn-toggle">Начать лекцию</button>
+            </article>
+
+            <!-- Лекция 4 -->
+            <article class="lecture-card" data-lecture="4">
+                <h3>Лекция 4. Публикация сайта</h3>
+                <p class="preview">DNS, хостинг, домены, HTTPS, коды состояния, Git.</p>
+                <div class="lecture-body hidden">
+                    <p><strong>Что происходит, когда вы вводите адрес сайта в браузер?</strong></p>
+                    <ol>
+                        <li>Браузер отправляет запрос на DNS-сервер: «Какой IP-адрес у этого домена?».</li>
+                        <li>DNS отвечает IP-адресом (например, <code>104.198.14.52</code>).</li>
+                        <li>Браузер устанавливает соединение и отправляет HTTP-запрос <code>GET /</code>.</li>
+                        <li>Сервер находит файлы и отдаёт ответ <code>200 OK + index.html</code>.</li>
+                        <li>Браузер читает HTML, находит стили и скрипты, подгружает их и отрисовывает страницу.</li>
+                    </ol>
+
+                    <p><strong>Анатомия URL:</strong> <code>https://my-site.netlify.app/projects/web.html?lang=ru#skills</code></p>
+                    <ul>
+                        <li><code>https://</code> — протокол передачи данных (HTTPS с шифрованием).</li>
+                        <li><code>my-site.netlify.app</code> — доменное имя.</li>
+                        <li><code>/projects/web.html</code> — путь к конкретному файлу на сервере.</li>
+                        <li><code>?lang=ru</code> — GET-параметры (доп. данные для страницы).</li>
+                        <li><code>#skills</code> — якорь (прокручивает к блоку с id="skills").</li>
+                    </ul>
+
+                    <p><strong>Виды хостинга:</strong></p>
+                    <ul>
+                        <li><em>Статический</em> (наш случай) — подходит для HTML/CSS/JS. Бесплатные: Netlify, GitHub Pages, Vercel.</li>
+                        <li><em>Виртуальный хостинг</em> — от 100 руб/мес, подходит для WordPress/PHP.</li>
+                        <li><em>VPS</em> — от 300 руб/мес, полноценный сервер с настройкой.</li>
+                    </ul>
+
+                    <p><strong>HTTPS и коды состояний:</strong> HTTP передает данные открыто, HTTPS шифрует их (замочек в браузере). Обеспечивается SSL-сертификатами (часто бесплатными от Let's Encrypt).</p>
+                    <p>Ответы сервера всегда содержат код:</p>
+                    <ul>
+                        <li><code>200</code> — OK (успешно).</li>
+                        <li><code>301/302</code> — Перенаправление (редирект).</li>
+                        <li><code>404</code> — Not Found (страница не найдена).</li>
+                        <li><code>403</code> — Forbidden (доступ запрещен).</li>
+                        <li><code>500</code> — Internal Server Error (ошибка на сервере).</li>
+                    </ul>
+                </div>
+                <button class="btn-toggle">Начать лекцию</button>
+            </article>
+        </section>
+
+        <!-- КАРТА -->
+        <section id="map" class="content-section">
+            <h2 class="section-title">Карта курса</h2>
+            <p style="color: #94a3b8; margin-bottom: 20px;">Нажмите на узел, чтобы перейти к нужному разделу.</p>
+            <div class="map-container">
+                <svg id="course-map" viewBox="0 0 800 300">
+                    <line x1="120" y1="80" x2="400" y2="80" class="map-line"/>
+                    <line x1="400" y1="80" x2="680" y2="80" class="map-line"/>
+                    <line x1="680" y1="80" x2="680" y2="220" class="map-line"/>
+                    <line x1="400" y1="80" x2="400" y2="220" class="map-line"/>
+                    <line x1="120" y1="80" x2="120" y2="220" class="map-line"/>
+
+                    <g class="map-node" data-target="lectures" data-lecture="1">
+                        <rect x="40" y="40" width="160" height="80" rx="12"/>
+                        <text x="120" y="75">HTML</text>
+                        <text x="120" y="95" class="map-sub">Лекция 1</text>
+                    </g>
+                    <g class="map-node" data-target="lectures" data-lecture="2">
+                        <rect x="320" y="40" width="160" height="80" rx="12"/>
+                        <text x="400" y="75">Семантика</text>
+                        <text x="400" y="95" class="map-sub">Лекция 2</text>
+                    </g>
+                    <g class="map-node" data-target="lectures" data-lecture="3">
+                        <rect x="600" y="40" width="160" height="80" rx="12"/>
+                        <text x="680" y="75">JavaScript</text>
+                        <text x="680" y="95" class="map-sub">Лекция 3</text>
+                    </g>
+                    <g class="map-node" data-target="lectures" data-lecture="4">
+                        <rect x="600" y="180" width="160" height="80" rx="12"/>
+                        <text x="680" y="215">Публикация</text>
+                        <text x="680" y="235" class="map-sub">Лекция 4</text>
+                    </g>
+                    <g class="map-node" data-target="test">
+                        <rect x="320" y="180" width="160" height="80" rx="12"/>
+                        <text x="400" y="215">Тест</text>
+                        <text x="400" y="235" class="map-sub">Проверка знаний</text>
+                    </g>
+                        <g class="map-node" data-target="plan90">
+                        <rect x="40" y="180" width="160" height="80" rx="12"/>
+                        <text x="120" y="215">План</text>
+                        <text x="120" y="235" class="map-sub">90 дней</text>
+                    </g>
+                </svg>
+            </div>
+        </section>
+
+                <!-- ПЛАН НА 90 ДНЕЙ -->
+        <section id="plan90" class="content-section">
+            <h2 class="section-title">План на 90 дней</h2>
+            <div class="plan-grid">
+                
+                <div class="plan-card">
+                    <h3>Дни 1–30: Углубление базы</h3>
+                    <p><strong>Цель:</strong> Научиться верстать адаптивные и семантические страницы.</p>
+                    <ul class="plan-list">
+                        <li>Повторение семантики HTML и доступности (a11y).</li>
+                        <li>Верстка по макетам Figma (Pixel Perfect).</li>
+                        <li>Освоение Flexbox и CSS Grid для сложных сеток.</li>
+                        <li>Базовый JavaScript: DOM, события, массивы и объекты.</li>
+                        <li><em>Проект:</em> Адаптивный лендинг с интерактивным меню.</li>
+                    </ul>
+                </div>
+
+                <div class="plan-card">
+                    <h3>Дни 31–60: Фреймворки и API</h3>
+                    <p><strong>Цель:</strong> Перейти от чистого JS к созданию динамичных интерфейсов.</p>
+                    <ul class="plan-list">
+                        <li>Изучение современного фреймворка (React или Vue).</li>
+                        <li>Понимание компонентного подхода и состояния (State).</li>
+                        <li>Освоение сборщиков: Vite или Webpack.</li>
+                        <li>Работа с REST API (fetch, axios) и асинхронностью (async/await).</li>
+                        <li>Внедрение системы контроля версий Git (ветки, пул-реквесты).</li>
+                        <li><em>Проект:</em> SPA-приложение (например, поисковик фильмов).</li>
+                    </ul>
+                </div>
+
+                <div class="plan-card">
+                    <h3>Дни 61–90: Портфолио и карьера</h3>
+                    <p><strong>Цель:</strong> Упаковать навыки и успешно пройти собеседование на Junior.</p>
+                    <ul class="plan-list">
+                        <li>Создание 2-3 комплексных пет-проектов.</li>
+                        <li>Деплой проектов на Vercel или Netlify.</li>
+                        <li>Оформление профиля на GitHub (README, структура).</li>
+                        <li>Составление резюме и профиля в LinkedIn.</li>
+                        <li>Подготовка к алгоритмическим задачкам и теории JS.</li>
+                        <li><em>Проект:</em> Финальное портфолио-сайт со всеми работами.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ТЕСТ -->
+        <section id="test" class="content-section">
+            <h2 class="section-title">Проверка знаний</h2>
+            <form id="quiz-form" class="quiz-form">
+                <div class="quiz-item" data-q="1">
+                    <p><strong>1.</strong> Какая строка всегда первая в HTML-документе?</p>
+                    <label><input type="radio" name="q1" value="a"> &lt;html lang="ru"&gt;</label>
+                    <label><input type="radio" name="q1" value="b"> &lt;!DOCTYPE html&gt;</label>
+                    <label><input type="radio" name="q1" value="c"> &lt;head&gt;</label>
+                </div>
+                <div class="quiz-item" data-q="2">
+                    <p><strong>2.</strong> Какой тег — одиночный (пустой)?</p>
+                    <label><input type="radio" name="q2" value="a"> &lt;p&gt;</label>
+                    <label><input type="radio" name="q2" value="b"> &lt;br&gt;</label>
+                    <label><input type="radio" name="q2" value="c"> &lt;div&gt;</label>
+                </div>
+                <div class="quiz-item" data-q="3">
+                    <p><strong>3.</strong> Что делает атрибут <code>defer</code> у скрипта?</p>
+                    <label><input type="radio" name="q3" value="a"> Выполняет скрипт после загрузки HTML</label>
+                    <label><input type="radio" name="q3" value="b"> Загружает скрипт с сервера</label>
+                    <label><input type="radio" name="q3" value="c"> Отключает JavaScript</label>
+                </div>
+                <div class="quiz-item" data-q="4">
+                    <p><strong>4.</strong> Какое объявление переменной нельзя менять?</p>
+                    <label><input type="radio" name="q4" value="a"> let</label>
+                    <label><input type="radio" name="q4" value="b"> var</label>
+                    <label><input type="radio" name="q4" value="c"> const</label>
+                </div>
+                <div class="quiz-item" data-q="5">
+                    <p><strong>5.</strong> Что означает код состояния 404?</p>
+                    <label><input type="radio" name="q5" value="a"> OK</label>
+                    <label><input type="radio" name="q5" value="b"> Перенаправление</label>
+                    <label><input type="radio" name="q5" value="c"> Страница не найдена</label>
+                </div>
+                <button type="submit" class="btn-primary" style="margin-top: 20px; width: fit-content;">Проверить знания</button>
+            </form>
+            <p id="quiz-result" class="result-msg"></p>
+        </section>
+
+
+    <!-- ПОДВАЛ -->
+    <footer>
+        <div class="footer-content">
+            <div>
+                <h4>Лекция 08 · Профессия фронтенд-разработчика</h4>
+                <p>Интерактивный конспект: карта ролей, лаборатория компонентов, карьерная лестница, тест и план на 90 дней.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#start">В начало</a>
+                <a href="#plan90">Лаборатория</a>
+                <a href="#test">Тест</a>
+                <a href="#map">План</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
